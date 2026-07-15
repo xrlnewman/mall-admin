@@ -1,0 +1,146 @@
+/* ==========================================================
+ * Mall Admin — Global styles
+ * 主色 #409EFF / 成功 #67C23A / 警告 #E6A23C / 危险 #F56C6C
+ * ========================================================== */
+
+:root {
+  --color-primary: #409eff;
+  --color-primary-light: #ecf5ff;
+  --color-primary-dark: #337ecc;
+  --color-success: #67c23a;
+  --color-warning: #e6a23c;
+  --color-danger: #f56c6c;
+  --color-info: #909399;
+
+  --bg-page: #f3f5f9;
+  --bg-card: #ffffff;
+  --bg-aside: linear-gradient(180deg, #1e2a47 0%, #1a2238 100%);
+
+  --text-primary: #1f2d3d;
+  --text-regular: #4c5563;
+  --text-secondary: #8492a6;
+  --text-placeholder: #b3becc;
+
+  --border-base: #ebeef5;
+  --border-light: #f2f4f8;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --shadow-card: 0 1px 2px rgba(0, 21, 41, 0.04), 0 4px 16px rgba(0, 21, 41, 0.04);
+  --shadow-hover: 0 6px 24px rgba(64, 158, 255, 0.12);
+}
+
+html, body, #app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC",
+               "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  color: var(--text-primary);
+  background: var(--bg-page);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* { box-sizing: border-box; }
+
+/* ========== 通用页面容器 ========== */
+.page-card {
+  background: var(--bg-card);
+  padding: 20px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.box-card {
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  background: var(--bg-card);
+  padding: 20px;
+  border: 1px solid var(--border-light);
+}
+
+.page-toolbar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.page-toolbar .filler { flex: 1; }
+
+.page-section { margin-bottom: 16px; }
+
+.page-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.page-title::before {
+  content: '';
+  display: inline-block;
+  width: 3px;
+  height: 16px;
+  background: var(--color-primary);
+  border-radius: 2px;
+}
+
+/* ========== 渐变背景 ========== */
+.gradient-blue   { background: linear-gradient(135deg, #409eff 0%, #60a5fa 100%); color: #fff; }
+.gradient-green  { background: linear-gradient(135deg, #67c23a 0%, #95d475 100%); color: #fff; }
+.gradient-orange { background: linear-gradient(135deg, #e6a23c 0%, #f8b96d 100%); color: #fff; }
+.gradient-pink   { background: linear-gradient(135deg, #f56c6c 0%, #ff9595 100%); color: #fff; }
+.gradient-purple { background: linear-gradient(135deg, #6366f1 0%, #8b85ff 100%); color: #fff; }
+.gradient-cyan   { background: linear-gradient(135deg, #11cdef 0%, #6cf0ff 100%); color: #fff; }
+
+/* ========== Element Plus 微调 ========== */
+.el-card {
+  border-radius: var(--radius-md) !important;
+  border: 1px solid var(--border-light) !important;
+  box-shadow: var(--shadow-card) !important;
+}
+.el-card__header { padding: 14px 20px !important; font-weight: 600; }
+
+.el-table { border-radius: var(--radius-sm); }
+.el-table th.el-table__cell {
+  background: #fafbfc !important;
+  color: var(--text-regular) !important;
+  font-weight: 600;
+}
+
+.el-button { border-radius: 6px; font-weight: 500; }
+.el-tag { border-radius: 4px; }
+
+.el-pagination { justify-content: flex-end; margin-top: 16px; }
+
+/* ========== 工具 ========== */
+.flex { display: flex; }
+.flex-1 { flex: 1; }
+.flex-between { display: flex; justify-content: space-between; align-items: center; }
+.flex-center { display: flex; justify-content: center; align-items: center; }
+.gap-8 { gap: 8px; }
+.gap-12 { gap: 12px; }
+.gap-16 { gap: 16px; }
+.mt-12 { margin-top: 12px; }
+.mt-16 { margin-top: 16px; }
+.mt-20 { margin-top: 20px; }
+.mb-12 { margin-bottom: 12px; }
+.mb-16 { margin-bottom: 16px; }
+
+.text-muted { color: var(--text-secondary); font-size: 13px; }
+.text-strong { font-weight: 600; color: var(--text-primary); }
+.text-up { color: var(--color-success); }
+.text-down { color: var(--color-danger); }
+.text-warn { color: var(--color-warning); }
+
+/* 滚动条美化 */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #d4d8e0; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #b0b6c0; }
+::-webkit-scrollbar-track { background: transparent; }
